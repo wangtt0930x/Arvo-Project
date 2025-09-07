@@ -1,8 +1,8 @@
-# 🚀 Auto-Deployment Chat System
+# Auto-Deployment Chat System
 
 An intelligent backend system that automates application deployment based on natural language input and code repositories. Simply describe what you want to deploy, provide a GitHub repository or zip file, and the system will automatically analyze, provision infrastructure, and deploy your application with minimal intervention.
 
-## ✨ Features
+## Features
 
 - **Natural Language Processing**: Describe your deployment requirements in plain English
 - **Multi-Platform Support**: Deploy Python (Flask, Django, FastAPI), Node.js (Express, React, Next.js), and more
@@ -14,7 +14,7 @@ An intelligent backend system that automates application deployment based on nat
 - **REST API**: Programmatic access for integration with other tools
 - **Comprehensive Logging**: Detailed logs for troubleshooting and monitoring
 
-## 🏗️ Architecture
+## Architecture
 
 ```
 ┌─────────────────┐    ┌──────────────────┐    ┌─────────────────┐
@@ -35,7 +35,7 @@ An intelligent backend system that automates application deployment based on nat
 └─────────────┘    └─────────────────┘    └─────────────────┘
 ```
 
-## 🚀 Quick Start
+## Quick Start
 
 ### Prerequisites
 
@@ -163,7 +163,7 @@ The system automatically generates Terraform configurations with:
 - **SSH Key Management**: Secure access to instances
 - **IAM Roles**: Least privilege access
 
-## 🛠️ Development
+## Development
 
 ### Project Structure
 
@@ -191,7 +191,7 @@ arvo/
 2. **Create Terraform templates** in `_generate_*_terraform()`
 3. **Add deployment logic** in `deploy_infrastructure()`
 
-## 🧪 Testing
+## Testing
 
 ### Run Tests
 
@@ -223,7 +223,7 @@ The system includes test cases for:
 - **CPU**: Low usage, mostly I/O bound
 - **Storage**: Temporary files cleaned up automatically
 
-## 🚨 Troubleshooting
+## Troubleshooting
 
 ### Common Issues
 
@@ -254,7 +254,7 @@ The system includes test cases for:
 python autodeploy.py --verbose "Deploy this app" https://github.com/user/repo
 ```
 
-## 🤝 Contributing
+## Contributing
 
 1. Fork the repository
 2. Create a feature branch
@@ -262,37 +262,16 @@ python autodeploy.py --verbose "Deploy this app" https://github.com/user/repo
 4. Add tests
 5. Submit a pull request
 
-## 📄 License
 
-This project is licensed under the MIT License - see the LICENSE file for details.
 
-## 🙏 Acknowledgments
+## Acknowledgments
 
 - **Terraform**: Infrastructure as Code
 - **AWS**: Cloud infrastructure
 - **Flask**: Web framework
 - **GitPython**: Git repository handling
 
-## 📞 Support
 
-For support and questions:
-- Create an issue on GitHub
-- Check the troubleshooting section
-- Review deployment logs
-
-## 🔮 Roadmap
-
-### Planned Features
-- [ ] GCP and Azure support
-- [ ] Kubernetes deployment
-- [ ] Docker containerization
-- [ ] Database provisioning
-- [ ] SSL certificate management
-- [ ] Auto-scaling configuration
-- [ ] CI/CD integration
-- [ ] Multi-region deployment
-- [ ] Cost optimization
-- [ ] Advanced monitoring
 
 ### Version History
 - **v1.0.0**: Initial release with AWS support
@@ -300,6 +279,3 @@ For support and questions:
 - **v1.2.0**: Enhanced application detection
 - **v1.3.0**: Added zip file support
 
----
-
-**Made with ❤️ for developers who want to focus on code, not deployment.**
