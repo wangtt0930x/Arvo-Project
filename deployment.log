@@ -1,0 +1,668 @@
+2025-09-06 12:45:43,644 - INFO - 🔍 Testing Repository Analysis...
+2025-09-06 12:45:43,644 - INFO - Analyzing: https://github.com/Arvo-AI/hello_world
+2025-09-06 12:45:43,644 - INFO - Cloning repository: https://github.com/Arvo-AI/hello_world
+2025-09-06 12:45:44,334 - INFO - Repository cloned to: /var/folders/ll/bdsd7zmj3zgg4132tg87rls80000gn/T/tmpf5615n0r
+2025-09-06 12:45:44,334 - INFO - Analyzing repository at: /var/folders/ll/bdsd7zmj3zgg4132tg87rls80000gn/T/tmpf5615n0r
+2025-09-06 12:45:44,335 - INFO - Application analysis complete: AppInfo(app_type='unknown', dependencies=[], start_command="echo 'No start command determined'", port=5000, environment_vars={}, needs_database=False, framework='generic')
+2025-09-06 12:45:44,335 - INFO -   App Type: unknown
+2025-09-06 12:45:44,335 - INFO -   Framework: generic
+2025-09-06 12:45:44,335 - INFO -   Start Command: echo 'No start command determined'
+2025-09-06 12:45:44,335 - INFO -   Port: 5000
+2025-09-06 12:45:44,335 - INFO -   Dependencies: 0 found
+2025-09-06 12:45:44,337 - INFO - Analyzing: https://github.com/pallets/flask/tree/main/examples/tutorial
+2025-09-06 12:45:44,337 - INFO - Cloning repository: https://github.com/pallets/flask/tree/main/examples/tutorial
+2025-09-06 12:45:44,851 - ERROR - Failed to clone repository: Cmd('git') failed due to: exit code(128)
+  cmdline: git clone -v -- https://github.com/pallets/flask/tree/main/examples/tutorial /var/folders/ll/bdsd7zmj3zgg4132tg87rls80000gn/T/tmpeeftewgj
+  stderr: 'Cloning into '/var/folders/ll/bdsd7zmj3zgg4132tg87rls80000gn/T/tmpeeftewgj'...
+fatal: repository 'https://github.com/pallets/flask/tree/main/examples/tutorial/' not found
+'
+2025-09-06 12:45:44,852 - ERROR -   Analysis failed: Cmd('git') failed due to: exit code(128)
+  cmdline: git clone -v -- https://github.com/pallets/flask/tree/main/examples/tutorial /var/folders/ll/bdsd7zmj3zgg4132tg87rls80000gn/T/tmpeeftewgj
+  stderr: 'Cloning into '/var/folders/ll/bdsd7zmj3zgg4132tg87rls80000gn/T/tmpeeftewgj'...
+fatal: repository 'https://github.com/pallets/flask/tree/main/examples/tutorial/' not found
+'
+2025-09-06 12:45:44,852 - INFO - Analyzing: https://github.com/expressjs/express/tree/master/examples/hello-world
+2025-09-06 12:45:44,852 - INFO - Cloning repository: https://github.com/expressjs/express/tree/master/examples/hello-world
+2025-09-06 12:45:45,581 - ERROR - Failed to clone repository: Cmd('git') failed due to: exit code(128)
+  cmdline: git clone -v -- https://github.com/expressjs/express/tree/master/examples/hello-world /var/folders/ll/bdsd7zmj3zgg4132tg87rls80000gn/T/tmp1nlabpb2
+  stderr: 'Cloning into '/var/folders/ll/bdsd7zmj3zgg4132tg87rls80000gn/T/tmp1nlabpb2'...
+fatal: repository 'https://github.com/expressjs/express/tree/master/examples/hello-world/' not found
+'
+2025-09-06 12:45:45,582 - ERROR -   Analysis failed: Cmd('git') failed due to: exit code(128)
+  cmdline: git clone -v -- https://github.com/expressjs/express/tree/master/examples/hello-world /var/folders/ll/bdsd7zmj3zgg4132tg87rls80000gn/T/tmp1nlabpb2
+  stderr: 'Cloning into '/var/folders/ll/bdsd7zmj3zgg4132tg87rls80000gn/T/tmp1nlabpb2'...
+fatal: repository 'https://github.com/expressjs/express/tree/master/examples/hello-world/' not found
+'
+2025-09-06 12:57:21,695 - INFO - 分析仓库: https://github.com/Arvo-AI/hello_world
+2025-09-06 12:57:21,695 - INFO - Cloning repository: https://github.com/Arvo-AI/hello_world
+2025-09-06 12:57:22,325 - INFO - Repository cloned to: /var/folders/ll/bdsd7zmj3zgg4132tg87rls80000gn/T/tmpt8rninbi
+2025-09-06 12:57:22,325 - INFO - Analyzing repository at: /var/folders/ll/bdsd7zmj3zgg4132tg87rls80000gn/T/tmpt8rninbi
+2025-09-06 12:57:22,326 - INFO - Application analysis complete: AppInfo(app_type='unknown', dependencies=[], start_command="echo 'No start command determined'", port=5000, environment_vars={}, needs_database=False, framework='generic')
+2025-09-06 12:58:14,273 - INFO - 🔍 测试仓库分析功能...
+2025-09-06 12:58:14,274 - INFO - 
+--- 分析仓库: Hello World Flask App ---
+2025-09-06 12:58:14,274 - INFO - URL: https://github.com/Arvo-AI/hello_world
+2025-09-06 12:58:14,274 - INFO - Cloning repository: https://github.com/Arvo-AI/hello_world
+2025-09-06 12:58:14,909 - INFO - Repository cloned to: /var/folders/ll/bdsd7zmj3zgg4132tg87rls80000gn/T/tmpup853fkq
+2025-09-06 12:58:14,909 - INFO - Analyzing repository at: /var/folders/ll/bdsd7zmj3zgg4132tg87rls80000gn/T/tmpup853fkq
+2025-09-06 12:58:14,910 - INFO - Application analysis complete: AppInfo(app_type='unknown', dependencies=[], start_command="echo 'No start command determined'", port=5000, environment_vars={}, needs_database=False, framework='generic')
+2025-09-06 12:58:14,910 - INFO - ✅ 分析成功!
+2025-09-06 12:58:14,910 - INFO -   应用类型: unknown
+2025-09-06 12:58:14,910 - INFO -   框架: generic
+2025-09-06 12:58:14,910 - INFO -   启动命令: echo 'No start command determined'
+2025-09-06 12:58:14,910 - INFO -   端口: 5000
+2025-09-06 12:58:14,910 - INFO -   依赖数量: 0
+2025-09-06 12:58:14,910 - INFO -   需要数据库: False
+2025-09-06 12:58:14,913 - INFO - 
+--- 分析仓库: Simple Flask App ---
+2025-09-06 12:58:14,913 - INFO - URL: https://github.com/pallets/flask
+2025-09-06 12:58:14,913 - INFO - Cloning repository: https://github.com/pallets/flask
+2025-09-06 12:58:16,076 - INFO - Repository cloned to: /var/folders/ll/bdsd7zmj3zgg4132tg87rls80000gn/T/tmp6dkvsb1p
+2025-09-06 12:58:16,076 - INFO - Analyzing repository at: /var/folders/ll/bdsd7zmj3zgg4132tg87rls80000gn/T/tmp6dkvsb1p
+2025-09-06 12:58:16,079 - INFO - Application analysis complete: AppInfo(app_type='unknown', dependencies=[], start_command="echo 'No start command determined'", port=5000, environment_vars={}, needs_database=False, framework='generic')
+2025-09-06 12:58:16,079 - INFO - ✅ 分析成功!
+2025-09-06 12:58:16,079 - INFO -   应用类型: unknown
+2025-09-06 12:58:16,079 - INFO -   框架: generic
+2025-09-06 12:58:16,079 - INFO -   启动命令: echo 'No start command determined'
+2025-09-06 12:58:16,079 - INFO -   端口: 5000
+2025-09-06 12:58:16,079 - INFO -   依赖数量: 0
+2025-09-06 12:58:16,079 - INFO -   需要数据库: False
+2025-09-06 12:58:16,091 - INFO - 
+--- 分析仓库: Express.js Repository ---
+2025-09-06 12:58:16,091 - INFO - URL: https://github.com/expressjs/express
+2025-09-06 12:58:16,091 - INFO - Cloning repository: https://github.com/expressjs/express
+2025-09-06 12:58:17,177 - INFO - Repository cloned to: /var/folders/ll/bdsd7zmj3zgg4132tg87rls80000gn/T/tmpziry6qki
+2025-09-06 12:58:17,177 - INFO - Analyzing repository at: /var/folders/ll/bdsd7zmj3zgg4132tg87rls80000gn/T/tmpziry6qki
+2025-09-06 12:58:17,181 - INFO - Application analysis complete: AppInfo(app_type='nodejs', dependencies=['accepts', 'body-parser', 'content-disposition', 'content-type', 'cookie', 'cookie-signature', 'debug', 'depd', 'encodeurl', 'escape-html', 'etag', 'finalhandler', 'fresh', 'http-errors', 'merge-descriptors', 'mime-types', 'on-finished', 'once', 'parseurl', 'proxy-addr', 'qs', 'range-parser', 'router', 'send', 'serve-static', 'statuses', 'type-is', 'vary'], start_command='node index.js', port=0, environment_vars={}, needs_database=False, framework='generic')
+2025-09-06 12:58:17,181 - INFO - ✅ 分析成功!
+2025-09-06 12:58:17,181 - INFO -   应用类型: nodejs
+2025-09-06 12:58:17,181 - INFO -   框架: generic
+2025-09-06 12:58:17,181 - INFO -   启动命令: node index.js
+2025-09-06 12:58:17,181 - INFO -   端口: 0
+2025-09-06 12:58:17,181 - INFO -   依赖数量: 28
+2025-09-06 12:58:17,181 - INFO -   需要数据库: False
+2025-09-06 12:58:17,181 - INFO -   主要依赖: ['accepts', 'body-parser', 'content-disposition', 'content-type', 'cookie']
+2025-09-06 14:24:58,042 - INFO - Analyzing repository: https://github.com/Arvo-AI/hello_world
+2025-09-06 14:24:58,042 - INFO - Cloning repository: https://github.com/Arvo-AI/hello_world
+2025-09-06 14:24:58,670 - INFO - Repository cloned to: /var/folders/ll/bdsd7zmj3zgg4132tg87rls80000gn/T/tmpq528gaj0
+2025-09-06 14:24:58,671 - INFO - Analyzing repository at: /var/folders/ll/bdsd7zmj3zgg4132tg87rls80000gn/T/tmpq528gaj0
+2025-09-06 14:24:58,671 - INFO - Application analysis complete: AppInfo(app_type='unknown', dependencies=[], start_command="echo 'No start command determined'", port=5000, environment_vars={}, needs_database=False, framework='generic')
+2025-09-06 14:26:39,865 - INFO - Analyzing repository: https://github.com/Arvo-AI/hello_world
+2025-09-06 14:26:39,866 - INFO - Cloning repository: https://github.com/Arvo-AI/hello_world
+2025-09-06 14:26:40,384 - INFO - Repository cloned to: /var/folders/ll/bdsd7zmj3zgg4132tg87rls80000gn/T/tmpgh4kpgux
+2025-09-06 14:26:40,384 - INFO - Analyzing repository at: /var/folders/ll/bdsd7zmj3zgg4132tg87rls80000gn/T/tmpgh4kpgux
+2025-09-06 14:26:40,385 - INFO - Application analysis complete: AppInfo(app_type='unknown', dependencies=[], start_command="echo 'No start command determined'", port=5000, environment_vars={}, needs_database=False, framework='generic')
+2025-09-06 14:27:07,773 - INFO - Analyzing repository: https://github.com/Arvo-AI/hello_world
+2025-09-06 14:27:07,773 - INFO - Cloning repository: https://github.com/Arvo-AI/hello_world
+2025-09-06 14:27:08,289 - INFO - Repository cloned to: /var/folders/ll/bdsd7zmj3zgg4132tg87rls80000gn/T/tmp_j_26rp_
+2025-09-06 14:27:08,289 - INFO - Analyzing repository at: /var/folders/ll/bdsd7zmj3zgg4132tg87rls80000gn/T/tmp_j_26rp_
+2025-09-06 14:27:08,290 - INFO - Application analysis complete: AppInfo(app_type='python', dependencies=['flask==2.1.3', 'werkzeug==2.1.2', 'flask-cors==5.0.0'], start_command='cd app && python app.py', port=5000, environment_vars={}, needs_database=False, framework='flask')
+2025-09-06 14:34:20,487 - INFO - Analyzing repository: https://github.com/Arvo-AI/hello_world
+2025-09-06 14:34:20,488 - INFO - Processing repository/zip: https://github.com/Arvo-AI/hello_world
+2025-09-06 14:34:21,042 - INFO - Repository cloned to: /var/folders/ll/bdsd7zmj3zgg4132tg87rls80000gn/T/tmpso0um9ab
+2025-09-06 14:34:21,042 - INFO - Analyzing repository at: /var/folders/ll/bdsd7zmj3zgg4132tg87rls80000gn/T/tmpso0um9ab
+2025-09-06 14:34:21,043 - INFO - Application analysis complete: AppInfo(app_type='python', dependencies=['flask==2.1.3', 'werkzeug==2.1.2', 'flask-cors==5.0.0'], start_command='cd app && python app.py', port=5000, environment_vars={}, needs_database=False, framework='flask')
+2025-09-06 14:36:36,500 - INFO - Analyzing repository: https://github.com/Arvo-AI/hello_world
+2025-09-06 14:36:36,500 - INFO - Processing repository/zip: https://github.com/Arvo-AI/hello_world
+2025-09-06 14:36:37,053 - INFO - Repository cloned to: /var/folders/ll/bdsd7zmj3zgg4132tg87rls80000gn/T/tmprbiqcpsi
+2025-09-06 14:36:37,053 - INFO - Analyzing repository at: /var/folders/ll/bdsd7zmj3zgg4132tg87rls80000gn/T/tmprbiqcpsi
+2025-09-06 14:36:37,054 - INFO - Application analysis complete: AppInfo(app_type='python', dependencies=['flask==2.1.3', 'werkzeug==2.1.2', 'flask-cors==5.0.0'], start_command='cd app && python app.py', port=5000, environment_vars={}, needs_database=False, framework='flask')
+2025-09-06 14:36:42,036 - INFO - Parsing natural language: Deploy this Flask application on AWS with auto-scaling
+2025-09-06 14:36:42,036 - INFO - Parsing natural language: Deploy this Node.js app on Google Cloud Platform using containers
+2025-09-06 14:36:42,036 - INFO - Parsing natural language: Deploy this Python app on Azure with database support
+2025-09-06 14:36:42,036 - INFO - Parsing natural language: Deploy this app using serverless architecture on AWS
+2025-09-06 14:36:59,787 - INFO - Generating Terraform configuration...
+2025-09-06 14:37:11,700 - INFO - Parsing natural language: Deploy this Flask application on AWS with auto-scaling
+2025-09-06 14:37:11,700 - INFO - Processing repository/zip: https://github.com/Arvo-AI/hello_world
+2025-09-06 14:37:12,180 - INFO - Repository cloned to: /var/folders/ll/bdsd7zmj3zgg4132tg87rls80000gn/T/tmp3xb47zvi
+2025-09-06 14:37:12,180 - INFO - Analyzing repository at: /var/folders/ll/bdsd7zmj3zgg4132tg87rls80000gn/T/tmp3xb47zvi
+2025-09-06 14:37:12,181 - INFO - Application analysis complete: AppInfo(app_type='python', dependencies=['flask==2.1.3', 'werkzeug==2.1.2', 'flask-cors==5.0.0'], start_command='cd app && python app.py', port=5000, environment_vars={}, needs_database=False, framework='flask')
+2025-09-06 14:37:12,181 - INFO - Determining deployment strategy...
+2025-09-06 14:37:12,181 - INFO - Deployment strategy: DeploymentConfig(provider=<CloudProvider.AWS: 'aws'>, deployment_type=<DeploymentType.VM: 'vm'>, instance_type='t3.micro', app_info=AppInfo(app_type='python', dependencies=['flask==2.1.3', 'werkzeug==2.1.2', 'flask-cors==5.0.0'], start_command='cd app && python app.py', port=5000, environment_vars={}, needs_database=False, framework='flask'), region='us-east-1')
+2025-09-06 14:37:59,030 - INFO - Parsing natural language: Deploy this Flask application on AWS with auto-scaling and database support
+2025-09-06 14:37:59,030 - INFO - Parsing natural language: Deploy this Node.js app on Google Cloud using containers
+2025-09-06 14:37:59,030 - INFO - Parsing natural language: Deploy this Python app on Azure with SSL certificate
+2025-09-06 14:38:06,363 - INFO - Processing repository/zip: https://github.com/Arvo-AI/hello_world
+2025-09-06 14:38:06,884 - INFO - Repository cloned to: /var/folders/ll/bdsd7zmj3zgg4132tg87rls80000gn/T/tmp2vp4iohs
+2025-09-06 14:38:06,884 - INFO - Analyzing repository at: /var/folders/ll/bdsd7zmj3zgg4132tg87rls80000gn/T/tmp2vp4iohs
+2025-09-06 14:38:06,885 - INFO - Application analysis complete: AppInfo(app_type='python', dependencies=['flask==2.1.3', 'werkzeug==2.1.2', 'flask-cors==5.0.0'], start_command='cd app && python app.py', port=5000, environment_vars={}, needs_database=False, framework='flask')
+2025-09-06 14:38:06,885 - INFO - Processing repository/zip: https://github.com/expressjs/express
+2025-09-06 14:38:07,912 - INFO - Repository cloned to: /var/folders/ll/bdsd7zmj3zgg4132tg87rls80000gn/T/tmp5644osgb
+2025-09-06 14:38:07,912 - INFO - Analyzing repository at: /var/folders/ll/bdsd7zmj3zgg4132tg87rls80000gn/T/tmp5644osgb
+2025-09-06 14:38:07,916 - INFO - Application analysis complete: AppInfo(app_type='nodejs', dependencies=['accepts', 'body-parser', 'content-disposition', 'content-type', 'cookie', 'cookie-signature', 'debug', 'depd', 'encodeurl', 'escape-html', 'etag', 'finalhandler', 'fresh', 'http-errors', 'merge-descriptors', 'mime-types', 'on-finished', 'once', 'parseurl', 'proxy-addr', 'qs', 'range-parser', 'router', 'send', 'serve-static', 'statuses', 'type-is', 'vary'], start_command='node index.js', port=0, environment_vars={}, needs_database=False, framework='generic')
+2025-09-06 14:38:17,230 - INFO - Generating Terraform configuration...
+2025-09-06 14:38:42,259 - INFO - Parsing natural language: Deploy this Flask application on AWS with database support and SSL
+2025-09-06 14:38:42,259 - INFO - Processing repository/zip: https://github.com/Arvo-AI/hello_world
+2025-09-06 14:38:42,737 - INFO - Repository cloned to: /var/folders/ll/bdsd7zmj3zgg4132tg87rls80000gn/T/tmpx51wnyuf
+2025-09-06 14:38:42,737 - INFO - Analyzing repository at: /var/folders/ll/bdsd7zmj3zgg4132tg87rls80000gn/T/tmpx51wnyuf
+2025-09-06 14:38:42,738 - INFO - Application analysis complete: AppInfo(app_type='python', dependencies=['flask==2.1.3', 'werkzeug==2.1.2', 'flask-cors==5.0.0'], start_command='cd app && python app.py', port=5000, environment_vars={}, needs_database=False, framework='flask')
+2025-09-06 14:38:42,738 - INFO - Determining deployment strategy...
+2025-09-06 14:38:42,738 - INFO - Deployment strategy: DeploymentConfig(provider=<CloudProvider.AWS: 'aws'>, deployment_type=<DeploymentType.VM: 'vm'>, instance_type='t3.micro', app_info=AppInfo(app_type='python', dependencies=['flask==2.1.3', 'werkzeug==2.1.2', 'flask-cors==5.0.0'], start_command='cd app && python app.py', port=5000, environment_vars={}, needs_database=False, framework='flask'), region='us-east-1')
+2025-09-06 14:38:42,738 - INFO - Generating Terraform configuration...
+2025-09-06 15:35:50,979 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://192.168.4.197:5000
+2025-09-06 15:35:50,979 - INFO - [33mPress CTRL+C to quit[0m
+2025-09-06 15:35:50,979 - INFO -  * Restarting with stat
+2025-09-06 15:35:51,105 - WARNING -  * Debugger is active!
+2025-09-06 15:35:51,111 - INFO -  * Debugger PIN: 131-353-040
+2025-09-06 15:36:06,387 - INFO - 127.0.0.1 - - [06/Sep/2025 15:36:06] "GET / HTTP/1.1" 200 -
+2025-09-06 15:36:06,476 - INFO - 127.0.0.1 - - [06/Sep/2025 15:36:06] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+2025-09-06 15:36:26,544 - INFO - Starting deployment deploy_1757198186
+2025-09-06 15:36:26,545 - INFO - 127.0.0.1 - - [06/Sep/2025 15:36:26] "POST /api/deploy HTTP/1.1" 200 -
+2025-09-06 15:36:26,545 - INFO - === Starting Auto-Deployment Process ===
+2025-09-06 15:36:26,545 - INFO - Parsing natural language: Deploy this Flask application on AWS
+2025-09-06 15:36:26,545 - INFO - Processing repository/zip: https://github.com/Arvo-AI/hello_world
+2025-09-06 15:36:26,553 - INFO - 127.0.0.1 - - [06/Sep/2025 15:36:26] "GET /api/status/deploy_1757198186 HTTP/1.1" 200 -
+2025-09-06 15:36:27,149 - INFO - Repository cloned to: /var/folders/ll/bdsd7zmj3zgg4132tg87rls80000gn/T/tmpv71tr37f
+2025-09-06 15:36:27,149 - INFO - Analyzing repository at: /var/folders/ll/bdsd7zmj3zgg4132tg87rls80000gn/T/tmpv71tr37f
+2025-09-06 15:36:27,150 - INFO - Application analysis complete: AppInfo(app_type='python', dependencies=['flask==2.1.3', 'werkzeug==2.1.2', 'flask-cors==5.0.0'], start_command='cd app && python app.py', port=5000, environment_vars={}, needs_database=False, framework='flask')
+2025-09-06 15:36:27,150 - INFO - Determining deployment strategy...
+2025-09-06 15:36:27,150 - INFO - Deployment strategy: DeploymentConfig(provider=<CloudProvider.AWS: 'aws'>, deployment_type=<DeploymentType.VM: 'vm'>, instance_type='t3.micro', app_info=AppInfo(app_type='python', dependencies=['flask==2.1.3', 'werkzeug==2.1.2', 'flask-cors==5.0.0'], start_command='cd app && python app.py', port=5000, environment_vars={}, needs_database=False, framework='flask'), region='us-east-1')
+2025-09-06 15:36:27,150 - INFO - Generating Terraform configuration...
+2025-09-06 15:36:27,150 - INFO - Deploying infrastructure with Terraform...
+2025-09-06 15:36:27,155 - ERROR - Deployment failed: [Errno 2] No such file or directory: 'terraform'
+2025-09-06 15:36:27,159 - ERROR - Deployment deploy_1757198186 failed: [Errno 2] No such file or directory: 'terraform'
+2025-09-06 15:36:31,771 - INFO - 127.0.0.1 - - [06/Sep/2025 15:36:31] "GET /api/status/deploy_1757198186 HTTP/1.1" 200 -
+2025-09-06 15:36:42,685 - INFO - Starting deployment deploy_1757198202
+2025-09-06 15:36:42,688 - INFO - 127.0.0.1 - - [06/Sep/2025 15:36:42] "POST /api/deploy HTTP/1.1" 200 -
+2025-09-06 15:36:42,695 - INFO - === Starting Auto-Deployment Process ===
+2025-09-06 15:36:42,698 - INFO - Parsing natural language: Deploy this Flask application on AWS
+2025-09-06 15:36:42,698 - INFO - Processing repository/zip: https://github.com/Arvo-AI/hello_world
+2025-09-06 15:36:42,702 - INFO - 127.0.0.1 - - [06/Sep/2025 15:36:42] "GET /api/status/deploy_1757198202 HTTP/1.1" 200 -
+2025-09-06 15:36:43,244 - INFO - Repository cloned to: /var/folders/ll/bdsd7zmj3zgg4132tg87rls80000gn/T/tmpkn6z9knf
+2025-09-06 15:36:43,244 - INFO - Analyzing repository at: /var/folders/ll/bdsd7zmj3zgg4132tg87rls80000gn/T/tmpkn6z9knf
+2025-09-06 15:36:43,245 - INFO - Application analysis complete: AppInfo(app_type='python', dependencies=['flask==2.1.3', 'werkzeug==2.1.2', 'flask-cors==5.0.0'], start_command='cd app && python app.py', port=5000, environment_vars={}, needs_database=False, framework='flask')
+2025-09-06 15:36:43,245 - INFO - Determining deployment strategy...
+2025-09-06 15:36:43,245 - INFO - Deployment strategy: DeploymentConfig(provider=<CloudProvider.AWS: 'aws'>, deployment_type=<DeploymentType.VM: 'vm'>, instance_type='t3.micro', app_info=AppInfo(app_type='python', dependencies=['flask==2.1.3', 'werkzeug==2.1.2', 'flask-cors==5.0.0'], start_command='cd app && python app.py', port=5000, environment_vars={}, needs_database=False, framework='flask'), region='us-east-1')
+2025-09-06 15:36:43,245 - INFO - Generating Terraform configuration...
+2025-09-06 15:36:43,245 - INFO - Deploying infrastructure with Terraform...
+2025-09-06 15:36:43,248 - ERROR - Deployment failed: [Errno 2] No such file or directory: 'terraform'
+2025-09-06 15:36:43,252 - ERROR - Deployment deploy_1757198202 failed: [Errno 2] No such file or directory: 'terraform'
+2025-09-06 15:36:47,709 - INFO - 127.0.0.1 - - [06/Sep/2025 15:36:47] "GET /api/status/deploy_1757198202 HTTP/1.1" 200 -
+2025-09-06 15:59:54,696 - INFO - Starting deployment deploy_1757199594
+2025-09-06 15:59:54,697 - INFO - 127.0.0.1 - - [06/Sep/2025 15:59:54] "POST /api/deploy HTTP/1.1" 200 -
+2025-09-06 15:59:54,697 - INFO - === Starting Auto-Deployment Process ===
+2025-09-06 15:59:54,698 - INFO - Parsing natural language: Deploy this Flask application on AWS
+2025-09-06 15:59:54,698 - INFO - Processing repository/zip: https://github.com/Arvo-AI/hello_world
+2025-09-06 15:59:54,706 - INFO - 127.0.0.1 - - [06/Sep/2025 15:59:54] "GET /api/status/deploy_1757199594 HTTP/1.1" 200 -
+2025-09-06 15:59:55,260 - INFO - Repository cloned to: /var/folders/ll/bdsd7zmj3zgg4132tg87rls80000gn/T/tmpt_pbkcgz
+2025-09-06 15:59:55,260 - INFO - Analyzing repository at: /var/folders/ll/bdsd7zmj3zgg4132tg87rls80000gn/T/tmpt_pbkcgz
+2025-09-06 15:59:55,260 - INFO - Application analysis complete: AppInfo(app_type='python', dependencies=['flask==2.1.3', 'werkzeug==2.1.2', 'flask-cors==5.0.0'], start_command='cd app && python app.py', port=5000, environment_vars={}, needs_database=False, framework='flask')
+2025-09-06 15:59:55,260 - INFO - Determining deployment strategy...
+2025-09-06 15:59:55,260 - INFO - Deployment strategy: DeploymentConfig(provider=<CloudProvider.AWS: 'aws'>, deployment_type=<DeploymentType.VM: 'vm'>, instance_type='t3.micro', app_info=AppInfo(app_type='python', dependencies=['flask==2.1.3', 'werkzeug==2.1.2', 'flask-cors==5.0.0'], start_command='cd app && python app.py', port=5000, environment_vars={}, needs_database=False, framework='flask'), region='us-east-1')
+2025-09-06 15:59:55,260 - INFO - Generating Terraform configuration...
+2025-09-06 15:59:55,260 - INFO - Deploying infrastructure with Terraform...
+2025-09-06 15:59:55,269 - ERROR - Deployment failed: [Errno 2] No such file or directory: 'terraform'
+2025-09-06 15:59:55,272 - ERROR - Deployment deploy_1757199594 failed: [Errno 2] No such file or directory: 'terraform'
+2025-09-06 15:59:59,714 - INFO - 127.0.0.1 - - [06/Sep/2025 15:59:59] "GET /api/status/deploy_1757199594 HTTP/1.1" 200 -
+2025-09-06 16:00:27,799 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://192.168.4.197:5000
+2025-09-06 16:00:27,799 - INFO - [33mPress CTRL+C to quit[0m
+2025-09-06 16:00:27,799 - INFO -  * Restarting with stat
+2025-09-06 16:00:27,915 - WARNING -  * Debugger is active!
+2025-09-06 16:00:27,920 - INFO -  * Debugger PIN: 131-353-040
+2025-09-06 16:00:38,090 - INFO - 127.0.0.1 - - [06/Sep/2025 16:00:38] "GET / HTTP/1.1" 200 -
+2025-09-06 16:01:24,615 - INFO - Starting deployment deploy_1757199684
+2025-09-06 16:01:24,616 - INFO - 127.0.0.1 - - [06/Sep/2025 16:01:24] "POST /api/deploy HTTP/1.1" 200 -
+2025-09-06 16:01:24,616 - INFO - === Starting Auto-Deployment Process ===
+2025-09-06 16:01:24,616 - INFO - Parsing natural language: Deploy this Flask application on AWS
+2025-09-06 16:01:24,616 - INFO - Processing repository/zip: https://github.com/Arvo-AI/hello_world
+2025-09-06 16:01:24,633 - INFO - 127.0.0.1 - - [06/Sep/2025 16:01:24] "GET /api/status/deploy_1757199684 HTTP/1.1" 200 -
+2025-09-06 16:01:25,208 - INFO - Repository cloned to: /var/folders/ll/bdsd7zmj3zgg4132tg87rls80000gn/T/tmp7gdwknv2
+2025-09-06 16:01:25,208 - INFO - Analyzing repository at: /var/folders/ll/bdsd7zmj3zgg4132tg87rls80000gn/T/tmp7gdwknv2
+2025-09-06 16:01:25,209 - INFO - Application analysis complete: AppInfo(app_type='python', dependencies=['flask==2.1.3', 'werkzeug==2.1.2', 'flask-cors==5.0.0'], start_command='cd app && python app.py', port=5000, environment_vars={}, needs_database=False, framework='flask')
+2025-09-06 16:01:25,209 - INFO - Determining deployment strategy...
+2025-09-06 16:01:25,209 - INFO - Deployment strategy: DeploymentConfig(provider=<CloudProvider.AWS: 'aws'>, deployment_type=<DeploymentType.VM: 'vm'>, instance_type='t3.micro', app_info=AppInfo(app_type='python', dependencies=['flask==2.1.3', 'werkzeug==2.1.2', 'flask-cors==5.0.0'], start_command='cd app && python app.py', port=5000, environment_vars={}, needs_database=False, framework='flask'), region='us-east-1')
+2025-09-06 16:01:25,210 - INFO - Generating Terraform configuration...
+2025-09-06 16:01:25,210 - INFO - Deploying infrastructure with Terraform...
+2025-09-06 16:01:25,213 - ERROR - Deployment failed: [Errno 2] No such file or directory: 'terraform'
+2025-09-06 16:01:25,217 - ERROR - Deployment deploy_1757199684 failed: [Errno 2] No such file or directory: 'terraform'
+2025-09-06 16:01:29,649 - INFO - 127.0.0.1 - - [06/Sep/2025 16:01:29] "GET /api/status/deploy_1757199684 HTTP/1.1" 200 -
+2025-09-06 16:01:36,827 - INFO -  * Detected change in '/Users/wangtiantuo/Desktop/arvo/web_api.py', reloading
+2025-09-06 16:01:36,853 - INFO -  * Restarting with stat
+2025-09-06 16:01:37,034 - WARNING -  * Debugger is active!
+2025-09-06 16:01:37,038 - INFO -  * Debugger PIN: 131-353-040
+2025-09-06 16:01:39,311 - INFO -  * Detected change in '/Users/wangtiantuo/Desktop/arvo/test_deployment.py', reloading
+2025-09-06 16:01:39,332 - INFO -  * Restarting with stat
+2025-09-06 16:01:39,458 - WARNING -  * Debugger is active!
+2025-09-06 16:01:39,461 - INFO -  * Debugger PIN: 131-353-040
+2025-09-06 16:01:49,402 - INFO -  * Detected change in '/Users/wangtiantuo/Desktop/arvo/demo_script.py', reloading
+2025-09-06 16:01:49,423 - INFO -  * Restarting with stat
+2025-09-06 16:01:49,601 - WARNING -  * Debugger is active!
+2025-09-06 16:01:49,605 - INFO -  * Debugger PIN: 131-353-040
+2025-09-06 16:02:29,308 - INFO - === Starting Auto-Deployment Process ===
+2025-09-06 16:02:29,309 - INFO - Parsing natural language: Deploy this Flask app on AWS
+2025-09-06 16:02:29,309 - INFO - Processing repository/zip: https://github.com/Arvo-AI/hello_world
+2025-09-06 16:02:29,836 - INFO - Repository cloned to: /var/folders/ll/bdsd7zmj3zgg4132tg87rls80000gn/T/tmpwe7vacwe
+2025-09-06 16:02:29,837 - INFO - Analyzing repository at: /var/folders/ll/bdsd7zmj3zgg4132tg87rls80000gn/T/tmpwe7vacwe
+2025-09-06 16:02:29,837 - INFO - Application analysis complete: AppInfo(app_type='python', dependencies=['flask==2.1.3', 'werkzeug==2.1.2', 'flask-cors==5.0.0'], start_command='cd app && python app.py', port=5000, environment_vars={}, needs_database=False, framework='flask')
+2025-09-06 16:02:29,837 - INFO - Determining deployment strategy...
+2025-09-06 16:02:29,837 - INFO - Deployment strategy: DeploymentConfig(provider=<CloudProvider.AWS: 'aws'>, deployment_type=<DeploymentType.VM: 'vm'>, instance_type='t3.micro', app_info=AppInfo(app_type='python', dependencies=['flask==2.1.3', 'werkzeug==2.1.2', 'flask-cors==5.0.0'], start_command='cd app && python app.py', port=5000, environment_vars={}, needs_database=False, framework='flask'), region='us-east-1')
+2025-09-06 16:02:29,837 - INFO - Generating Terraform configuration...
+2025-09-06 16:02:29,837 - INFO - Deploying infrastructure with Terraform...
+2025-09-06 16:02:29,840 - ERROR - Deployment failed: [Errno 2] No such file or directory: 'terraform'
+2025-09-06 16:03:06,199 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://192.168.4.197:5000
+2025-09-06 16:03:06,199 - INFO - [33mPress CTRL+C to quit[0m
+2025-09-06 16:03:06,200 - INFO -  * Restarting with stat
+2025-09-06 16:03:06,340 - WARNING -  * Debugger is active!
+2025-09-06 16:03:06,343 - INFO -  * Debugger PIN: 131-353-040
+2025-09-06 16:05:15,570 - INFO - Parsing natural language: Deploy this Flask application on AWS
+2025-09-06 16:05:15,570 - INFO - Processing repository/zip: https://github.com/Arvo-AI/hello_world
+2025-09-06 16:05:16,148 - INFO - Repository cloned to: /var/folders/ll/bdsd7zmj3zgg4132tg87rls80000gn/T/tmpg4p238gq
+2025-09-06 16:05:16,149 - INFO - Analyzing repository at: /var/folders/ll/bdsd7zmj3zgg4132tg87rls80000gn/T/tmpg4p238gq
+2025-09-06 16:05:16,150 - INFO - Application analysis complete: AppInfo(app_type='python', dependencies=['flask==2.1.3', 'werkzeug==2.1.2', 'flask-cors==5.0.0'], start_command='cd app && python app.py', port=5000, environment_vars={}, needs_database=False, framework='flask')
+2025-09-06 16:05:16,150 - INFO - Determining deployment strategy...
+2025-09-06 16:05:16,150 - INFO - Deployment strategy: DeploymentConfig(provider=<CloudProvider.AWS: 'aws'>, deployment_type=<DeploymentType.VM: 'vm'>, instance_type='t3.micro', app_info=AppInfo(app_type='python', dependencies=['flask==2.1.3', 'werkzeug==2.1.2', 'flask-cors==5.0.0'], start_command='cd app && python app.py', port=5000, environment_vars={}, needs_database=False, framework='flask'), region='us-east-1')
+2025-09-06 16:05:16,150 - INFO - Generating Terraform configuration...
+2025-09-06 16:11:11,449 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://192.168.4.197:5000
+2025-09-06 16:11:11,449 - INFO - [33mPress CTRL+C to quit[0m
+2025-09-06 16:11:11,450 - INFO -  * Restarting with stat
+2025-09-06 16:11:11,579 - WARNING -  * Debugger is active!
+2025-09-06 16:11:11,584 - INFO -  * Debugger PIN: 131-353-040
+2025-09-06 16:11:17,000 - INFO - 127.0.0.1 - - [06/Sep/2025 16:11:17] "GET /health HTTP/1.1" 200 -
+2025-09-06 16:13:28,135 - INFO -  * Detected change in '/Users/wangtiantuo/Desktop/arvo/demo_script.py', reloading
+2025-09-06 16:13:28,155 - INFO -  * Restarting with stat
+2025-09-06 16:13:28,323 - WARNING -  * Debugger is active!
+2025-09-06 16:13:28,327 - INFO -  * Debugger PIN: 131-353-040
+2025-09-06 16:13:41,750 - INFO -  * Detected change in '/Users/wangtiantuo/Desktop/arvo/demo_script.py', reloading
+2025-09-06 16:13:41,773 - INFO -  * Restarting with stat
+2025-09-06 16:13:41,977 - WARNING -  * Debugger is active!
+2025-09-06 16:13:41,981 - INFO -  * Debugger PIN: 131-353-040
+2025-09-06 16:13:43,185 - INFO -  * Detected change in '/Users/wangtiantuo/Desktop/arvo/demo_script.py', reloading
+2025-09-06 16:13:43,206 - INFO -  * Restarting with stat
+2025-09-06 16:13:43,323 - WARNING -  * Debugger is active!
+2025-09-06 16:13:43,326 - INFO -  * Debugger PIN: 131-353-040
+2025-09-06 16:14:13,137 - INFO - 127.0.0.1 - - [06/Sep/2025 16:14:13] "GET / HTTP/1.1" 200 -
+2025-09-06 16:15:24,444 - INFO - Starting deployment deploy_1757200524
+2025-09-06 16:15:24,444 - INFO - 127.0.0.1 - - [06/Sep/2025 16:15:24] "POST /api/deploy HTTP/1.1" 200 -
+2025-09-06 16:15:24,445 - INFO - === Starting Auto-Deployment Process ===
+2025-09-06 16:15:24,445 - INFO - Parsing natural language: Deploy this Flask application on AWS
+2025-09-06 16:15:24,445 - INFO - Processing repository/zip: https://github.com/Arvo-AI/hello_world
+2025-09-06 16:15:24,450 - INFO - 127.0.0.1 - - [06/Sep/2025 16:15:24] "GET /api/status/deploy_1757200524 HTTP/1.1" 200 -
+2025-09-06 16:15:25,066 - INFO - Repository cloned to: /var/folders/ll/bdsd7zmj3zgg4132tg87rls80000gn/T/tmpaqoemy_0
+2025-09-06 16:15:25,066 - INFO - Analyzing repository at: /var/folders/ll/bdsd7zmj3zgg4132tg87rls80000gn/T/tmpaqoemy_0
+2025-09-06 16:15:25,067 - INFO - Application analysis complete: AppInfo(app_type='python', dependencies=['flask==2.1.3', 'werkzeug==2.1.2', 'flask-cors==5.0.0'], start_command='cd app && python app.py', port=5000, environment_vars={}, needs_database=False, framework='flask')
+2025-09-06 16:15:25,067 - INFO - Determining deployment strategy...
+2025-09-06 16:15:25,067 - INFO - Deployment strategy: DeploymentConfig(provider=<CloudProvider.AWS: 'aws'>, deployment_type=<DeploymentType.VM: 'vm'>, instance_type='t3.micro', app_info=AppInfo(app_type='python', dependencies=['flask==2.1.3', 'werkzeug==2.1.2', 'flask-cors==5.0.0'], start_command='cd app && python app.py', port=5000, environment_vars={}, needs_database=False, framework='flask'), region='us-east-1')
+2025-09-06 16:15:25,068 - INFO - Generating Terraform configuration...
+2025-09-06 16:15:25,068 - INFO - Deploying infrastructure with Terraform...
+2025-09-06 16:15:29,461 - INFO - 127.0.0.1 - - [06/Sep/2025 16:15:29] "GET /api/status/deploy_1757200524 HTTP/1.1" 200 -
+2025-09-06 16:15:34,468 - INFO - 127.0.0.1 - - [06/Sep/2025 16:15:34] "GET /api/status/deploy_1757200524 HTTP/1.1" 200 -
+2025-09-06 16:15:39,476 - INFO - 127.0.0.1 - - [06/Sep/2025 16:15:39] "GET /api/status/deploy_1757200524 HTTP/1.1" 200 -
+2025-09-06 16:15:44,767 - INFO - 127.0.0.1 - - [06/Sep/2025 16:15:44] "GET /api/status/deploy_1757200524 HTTP/1.1" 200 -
+2025-09-06 16:15:49,786 - INFO - 127.0.0.1 - - [06/Sep/2025 16:15:49] "GET /api/status/deploy_1757200524 HTTP/1.1" 200 -
+2025-09-06 16:15:55,798 - INFO - 127.0.0.1 - - [06/Sep/2025 16:15:55] "GET /api/status/deploy_1757200524 HTTP/1.1" 200 -
+2025-09-06 16:16:01,798 - INFO - 127.0.0.1 - - [06/Sep/2025 16:16:01] "GET /api/status/deploy_1757200524 HTTP/1.1" 200 -
+2025-09-06 16:16:07,784 - INFO - 127.0.0.1 - - [06/Sep/2025 16:16:07] "GET /api/status/deploy_1757200524 HTTP/1.1" 200 -
+2025-09-06 16:16:13,771 - INFO - 127.0.0.1 - - [06/Sep/2025 16:16:13] "GET /api/status/deploy_1757200524 HTTP/1.1" 200 -
+2025-09-06 16:16:19,769 - INFO - 127.0.0.1 - - [06/Sep/2025 16:16:19] "GET /api/status/deploy_1757200524 HTTP/1.1" 200 -
+2025-09-06 16:16:25,808 - INFO - 127.0.0.1 - - [06/Sep/2025 16:16:25] "GET /api/status/deploy_1757200524 HTTP/1.1" 200 -
+2025-09-06 16:16:30,813 - INFO - 127.0.0.1 - - [06/Sep/2025 16:16:30] "GET /api/status/deploy_1757200524 HTTP/1.1" 200 -
+2025-09-06 16:16:35,643 - ERROR - Terraform deployment failed: Command '['terraform', 'plan']' returned non-zero exit status 1.
+2025-09-06 16:16:35,643 - ERROR - Error output: None
+2025-09-06 16:16:35,643 - ERROR - Deployment failed: Command '['terraform', 'plan']' returned non-zero exit status 1.
+2025-09-06 16:16:35,646 - ERROR - Deployment deploy_1757200524 failed: Command '['terraform', 'plan']' returned non-zero exit status 1.
+2025-09-06 16:16:35,823 - INFO - 127.0.0.1 - - [06/Sep/2025 16:16:35] "GET /api/status/deploy_1757200524 HTTP/1.1" 200 -
+2025-09-06 16:19:02,905 - INFO -  * Detected change in '/Users/wangtiantuo/Desktop/arvo/autodeploy.py', reloading
+2025-09-06 16:19:02,943 - INFO -  * Restarting with stat
+2025-09-06 16:19:03,166 - WARNING -  * Debugger is active!
+2025-09-06 16:19:03,170 - INFO -  * Debugger PIN: 131-353-040
+2025-09-06 16:19:08,436 - INFO - === Starting Auto-Deployment Process ===
+2025-09-06 16:19:08,436 - INFO - Parsing natural language: Deploy this Flask application on AWS
+2025-09-06 16:19:08,436 - INFO - Processing repository/zip: https://github.com/Arvo-AI/hello_world
+2025-09-06 16:19:09,014 - INFO - Repository cloned to: /var/folders/ll/bdsd7zmj3zgg4132tg87rls80000gn/T/tmpmei8tddl
+2025-09-06 16:19:09,014 - INFO - Analyzing repository at: /var/folders/ll/bdsd7zmj3zgg4132tg87rls80000gn/T/tmpmei8tddl
+2025-09-06 16:19:09,015 - INFO - Application analysis complete: AppInfo(app_type='python', dependencies=['flask==2.1.3', 'werkzeug==2.1.2', 'flask-cors==5.0.0'], start_command='cd app && python app.py', port=5000, environment_vars={}, needs_database=False, framework='flask')
+2025-09-06 16:19:09,015 - INFO - Determining deployment strategy...
+2025-09-06 16:19:09,015 - INFO - Deployment strategy: DeploymentConfig(provider=<CloudProvider.AWS: 'aws'>, deployment_type=<DeploymentType.VM: 'vm'>, instance_type='t3.micro', app_info=AppInfo(app_type='python', dependencies=['flask==2.1.3', 'werkzeug==2.1.2', 'flask-cors==5.0.0'], start_command='cd app && python app.py', port=5000, environment_vars={}, needs_database=False, framework='flask'), region='us-east-1')
+2025-09-06 16:19:09,015 - INFO - Generating Terraform configuration...
+2025-09-06 16:19:09,015 - INFO - Deploying infrastructure with Terraform...
+2025-09-06 16:19:09,015 - INFO - Initializing Terraform...
+2025-09-06 16:19:10,572 - ERROR - Terraform deployment failed: Command '['terraform', 'init']' returned non-zero exit status 1.
+2025-09-06 16:19:10,572 - ERROR - Error output: None
+2025-09-06 16:19:10,572 - ERROR - Deployment failed: Command '['terraform', 'init']' returned non-zero exit status 1.
+2025-09-06 16:20:05,894 - INFO -  * Detected change in '/Users/wangtiantuo/Desktop/arvo/web_api.py', reloading
+2025-09-06 16:20:05,915 - INFO -  * Restarting with stat
+2025-09-06 16:20:06,084 - WARNING -  * Debugger is active!
+2025-09-06 16:20:06,087 - INFO -  * Debugger PIN: 131-353-040
+2025-09-06 16:27:35,303 - INFO -  * Detected change in '/Users/wangtiantuo/Desktop/arvo/autodeploy.py', reloading
+2025-09-06 16:27:35,333 - INFO -  * Restarting with stat
+2025-09-06 16:27:35,525 - WARNING -  * Debugger is active!
+2025-09-06 16:27:35,529 - INFO -  * Debugger PIN: 131-353-040
+2025-09-06 16:27:40,918 - INFO - === Starting Auto-Deployment Process ===
+2025-09-06 16:27:40,918 - INFO - Parsing natural language: Deploy this Flask application on AWS
+2025-09-06 16:27:40,918 - INFO - Processing repository/zip: https://github.com/Arvo-AI/hello_world
+2025-09-06 16:27:41,461 - INFO - Repository cloned to: /var/folders/ll/bdsd7zmj3zgg4132tg87rls80000gn/T/tmptixa1vt_
+2025-09-06 16:27:41,462 - INFO - Analyzing repository at: /var/folders/ll/bdsd7zmj3zgg4132tg87rls80000gn/T/tmptixa1vt_
+2025-09-06 16:27:41,462 - INFO - Application analysis complete: AppInfo(app_type='python', dependencies=['flask==2.1.3', 'werkzeug==2.1.2', 'flask-cors==5.0.0'], start_command='cd app && python app.py', port=5000, environment_vars={}, needs_database=False, framework='flask')
+2025-09-06 16:27:41,462 - INFO - Determining deployment strategy...
+2025-09-06 16:27:41,462 - INFO - Deployment strategy: DeploymentConfig(provider=<CloudProvider.AWS: 'aws'>, deployment_type=<DeploymentType.VM: 'vm'>, instance_type='t3.micro', app_info=AppInfo(app_type='python', dependencies=['flask==2.1.3', 'werkzeug==2.1.2', 'flask-cors==5.0.0'], start_command='cd app && python app.py', port=5000, environment_vars={}, needs_database=False, framework='flask'), region='us-east-1')
+2025-09-06 16:27:41,462 - INFO - Generating Terraform configuration...
+2025-09-06 16:27:41,462 - INFO - Deploying infrastructure with Terraform...
+2025-09-06 16:27:41,463 - INFO - Initializing Terraform...
+2025-09-06 16:27:44,386 - INFO - Planning Terraform deployment...
+2025-09-06 16:27:46,748 - ERROR - Terraform plan failed: [31m╷[0m[0m
+[31m│[0m [0m[1m[31mError: [0m[0m[1mValue for unconfigurable attribute[0m
+[31m│[0m [0m
+[31m│[0m [0m[0m  with aws_eip.app_eip,
+[31m│[0m [0m  on main.tf line 161, in resource "aws_eip" "app_eip":
+[31m│[0m [0m 161:   domain   = [4m"vpc"[0m[0m
+[31m│[0m [0m
+[31m│[0m [0mCan't configure a value for "domain": its value will be decided
+[31m│[0m [0mautomatically based on the result of applying this configuration.
+[31m╵[0m[0m
+
+2025-09-06 16:27:46,749 - ERROR - Terraform deployment failed: Command 'terraform plan' returned non-zero exit status 1.
+2025-09-06 16:27:46,749 - ERROR - Error output: None
+2025-09-06 16:27:46,749 - ERROR - Deployment failed: Command 'terraform plan' returned non-zero exit status 1.
+2025-09-06 16:27:54,003 - INFO -  * Detected change in '/Users/wangtiantuo/Desktop/arvo/autodeploy.py', reloading
+2025-09-06 16:27:54,023 - INFO -  * Restarting with stat
+2025-09-06 16:27:54,193 - WARNING -  * Debugger is active!
+2025-09-06 16:27:54,196 - INFO -  * Debugger PIN: 131-353-040
+2025-09-06 16:27:58,451 - INFO - === Starting Auto-Deployment Process ===
+2025-09-06 16:27:58,451 - INFO - Parsing natural language: Deploy this Flask application on AWS
+2025-09-06 16:27:58,451 - INFO - Processing repository/zip: https://github.com/Arvo-AI/hello_world
+2025-09-06 16:27:58,955 - INFO - Repository cloned to: /var/folders/ll/bdsd7zmj3zgg4132tg87rls80000gn/T/tmpiktrfq1t
+2025-09-06 16:27:58,955 - INFO - Analyzing repository at: /var/folders/ll/bdsd7zmj3zgg4132tg87rls80000gn/T/tmpiktrfq1t
+2025-09-06 16:27:58,956 - INFO - Application analysis complete: AppInfo(app_type='python', dependencies=['flask==2.1.3', 'werkzeug==2.1.2', 'flask-cors==5.0.0'], start_command='cd app && python app.py', port=5000, environment_vars={}, needs_database=False, framework='flask')
+2025-09-06 16:27:58,956 - INFO - Determining deployment strategy...
+2025-09-06 16:27:58,956 - INFO - Deployment strategy: DeploymentConfig(provider=<CloudProvider.AWS: 'aws'>, deployment_type=<DeploymentType.VM: 'vm'>, instance_type='t3.micro', app_info=AppInfo(app_type='python', dependencies=['flask==2.1.3', 'werkzeug==2.1.2', 'flask-cors==5.0.0'], start_command='cd app && python app.py', port=5000, environment_vars={}, needs_database=False, framework='flask'), region='us-east-1')
+2025-09-06 16:27:58,956 - INFO - Generating Terraform configuration...
+2025-09-06 16:27:58,956 - INFO - Deploying infrastructure with Terraform...
+2025-09-06 16:27:58,956 - INFO - Initializing Terraform...
+2025-09-06 16:28:01,342 - INFO - Planning Terraform deployment...
+2025-09-06 16:28:08,453 - WARNING - AWS credentials not configured. This is a demo mode.
+2025-09-06 16:28:08,453 - INFO - === Auto-Deployment Process Complete ===
+2025-09-06 16:28:19,246 - INFO -  * Detected change in '/Users/wangtiantuo/Desktop/arvo/autodeploy.py', reloading
+2025-09-06 16:28:19,269 - INFO -  * Restarting with stat
+2025-09-06 16:28:19,419 - WARNING -  * Debugger is active!
+2025-09-06 16:28:19,422 - INFO -  * Debugger PIN: 131-353-040
+2025-09-06 16:28:59,136 - INFO - Starting deployment deploy_1757201339
+2025-09-06 16:28:59,137 - INFO - 127.0.0.1 - - [06/Sep/2025 16:28:59] "POST /api/deploy HTTP/1.1" 200 -
+2025-09-06 16:28:59,137 - INFO - === Starting Auto-Deployment Process ===
+2025-09-06 16:28:59,138 - INFO - Parsing natural language: Deploy this Flask application on AWS
+2025-09-06 16:28:59,139 - INFO - Processing repository/zip: https://github.com/Arvo-AI/hello_world
+2025-09-06 16:28:59,146 - INFO - 127.0.0.1 - - [06/Sep/2025 16:28:59] "GET /api/status/deploy_1757201339 HTTP/1.1" 200 -
+2025-09-06 16:28:59,793 - INFO - Repository cloned to: /var/folders/ll/bdsd7zmj3zgg4132tg87rls80000gn/T/tmpxhzuq1z1
+2025-09-06 16:28:59,793 - INFO - Analyzing repository at: /var/folders/ll/bdsd7zmj3zgg4132tg87rls80000gn/T/tmpxhzuq1z1
+2025-09-06 16:28:59,794 - INFO - Application analysis complete: AppInfo(app_type='python', dependencies=['flask==2.1.3', 'werkzeug==2.1.2', 'flask-cors==5.0.0'], start_command='cd app && python app.py', port=5000, environment_vars={}, needs_database=False, framework='flask')
+2025-09-06 16:28:59,794 - INFO - Determining deployment strategy...
+2025-09-06 16:28:59,794 - INFO - Deployment strategy: DeploymentConfig(provider=<CloudProvider.AWS: 'aws'>, deployment_type=<DeploymentType.VM: 'vm'>, instance_type='t3.micro', app_info=AppInfo(app_type='python', dependencies=['flask==2.1.3', 'werkzeug==2.1.2', 'flask-cors==5.0.0'], start_command='cd app && python app.py', port=5000, environment_vars={}, needs_database=False, framework='flask'), region='us-east-1')
+2025-09-06 16:28:59,794 - INFO - Generating Terraform configuration...
+2025-09-06 16:28:59,794 - INFO - Deploying infrastructure with Terraform...
+2025-09-06 16:28:59,794 - INFO - Initializing Terraform...
+2025-09-06 16:29:02,477 - INFO - Planning Terraform deployment...
+2025-09-06 16:29:04,153 - INFO - 127.0.0.1 - - [06/Sep/2025 16:29:04] "GET /api/status/deploy_1757201339 HTTP/1.1" 200 -
+2025-09-06 16:29:09,161 - INFO - 127.0.0.1 - - [06/Sep/2025 16:29:09] "GET /api/status/deploy_1757201339 HTTP/1.1" 200 -
+2025-09-06 16:29:10,227 - WARNING - AWS credentials not configured. This is a demo mode.
+2025-09-06 16:29:10,227 - INFO - === Auto-Deployment Process Complete ===
+2025-09-06 16:29:10,230 - INFO - Deployment deploy_1757201339 completed successfully
+2025-09-06 16:29:14,168 - INFO - 127.0.0.1 - - [06/Sep/2025 16:29:14] "GET /api/status/deploy_1757201339 HTTP/1.1" 200 -
+2025-09-06 16:29:31,764 - INFO - 127.0.0.1 - - [06/Sep/2025 16:29:31] "GET / HTTP/1.1" 200 -
+2025-09-06 16:37:44,295 - INFO - 127.0.0.1 - - [06/Sep/2025 16:37:44] "GET /health HTTP/1.1" 200 -
+2025-09-06 16:38:24,583 - INFO - 127.0.0.1 - - [06/Sep/2025 16:38:24] "GET / HTTP/1.1" 200 -
+2025-09-06 16:38:25,020 - INFO - 127.0.0.1 - - [06/Sep/2025 16:38:25] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+2025-09-06 16:38:48,816 - INFO - Starting deployment deploy_1757201928
+2025-09-06 16:38:48,817 - INFO - 127.0.0.1 - - [06/Sep/2025 16:38:48] "POST /api/deploy HTTP/1.1" 200 -
+2025-09-06 16:38:48,817 - INFO - === Starting Auto-Deployment Process ===
+2025-09-06 16:38:48,817 - INFO - Parsing natural language: Deploy this flask application on AWS
+2025-09-06 16:38:48,817 - INFO - Processing repository/zip: https://github.com/Arvo-AI/hello_world
+2025-09-06 16:38:48,826 - INFO - 127.0.0.1 - - [06/Sep/2025 16:38:48] "GET /api/status/deploy_1757201928 HTTP/1.1" 200 -
+2025-09-06 16:38:49,426 - INFO - Repository cloned to: /var/folders/ll/bdsd7zmj3zgg4132tg87rls80000gn/T/tmpav8re06x
+2025-09-06 16:38:49,426 - INFO - Analyzing repository at: /var/folders/ll/bdsd7zmj3zgg4132tg87rls80000gn/T/tmpav8re06x
+2025-09-06 16:38:49,427 - INFO - Application analysis complete: AppInfo(app_type='python', dependencies=['flask==2.1.3', 'werkzeug==2.1.2', 'flask-cors==5.0.0'], start_command='cd app && python app.py', port=5000, environment_vars={}, needs_database=False, framework='flask')
+2025-09-06 16:38:49,427 - INFO - Determining deployment strategy...
+2025-09-06 16:38:49,427 - INFO - Deployment strategy: DeploymentConfig(provider=<CloudProvider.AWS: 'aws'>, deployment_type=<DeploymentType.VM: 'vm'>, instance_type='t3.micro', app_info=AppInfo(app_type='python', dependencies=['flask==2.1.3', 'werkzeug==2.1.2', 'flask-cors==5.0.0'], start_command='cd app && python app.py', port=5000, environment_vars={}, needs_database=False, framework='flask'), region='us-east-1')
+2025-09-06 16:38:49,427 - INFO - Generating Terraform configuration...
+2025-09-06 16:38:49,427 - INFO - Deploying infrastructure with Terraform...
+2025-09-06 16:38:49,427 - INFO - Initializing Terraform...
+2025-09-06 16:38:52,325 - INFO - Planning Terraform deployment...
+2025-09-06 16:38:53,834 - INFO - 127.0.0.1 - - [06/Sep/2025 16:38:53] "GET /api/status/deploy_1757201928 HTTP/1.1" 200 -
+2025-09-06 16:38:58,841 - INFO - 127.0.0.1 - - [06/Sep/2025 16:38:58] "GET /api/status/deploy_1757201928 HTTP/1.1" 200 -
+2025-09-06 16:38:59,436 - WARNING - AWS credentials not configured. This is a demo mode.
+2025-09-06 16:38:59,436 - INFO - === Auto-Deployment Process Complete ===
+2025-09-06 16:38:59,439 - INFO - Deployment deploy_1757201928 completed successfully
+2025-09-06 16:39:03,848 - INFO - 127.0.0.1 - - [06/Sep/2025 16:39:03] "GET /api/status/deploy_1757201928 HTTP/1.1" 200 -
+2025-09-06 16:39:40,624 - INFO - === Starting Auto-Deployment Process ===
+2025-09-06 16:39:40,624 - INFO - Parsing natural language: Deploy this Flask app on AWS
+2025-09-06 16:39:40,624 - INFO - Processing repository/zip: https://github.com/Arvo-AI/hello_world
+2025-09-06 16:39:41,176 - INFO - Repository cloned to: /var/folders/ll/bdsd7zmj3zgg4132tg87rls80000gn/T/tmpuurn9zye
+2025-09-06 16:39:41,176 - INFO - Analyzing repository at: /var/folders/ll/bdsd7zmj3zgg4132tg87rls80000gn/T/tmpuurn9zye
+2025-09-06 16:39:41,177 - INFO - Application analysis complete: AppInfo(app_type='python', dependencies=['flask==2.1.3', 'werkzeug==2.1.2', 'flask-cors==5.0.0'], start_command='cd app && python app.py', port=5000, environment_vars={}, needs_database=False, framework='flask')
+2025-09-06 16:39:41,177 - INFO - Determining deployment strategy...
+2025-09-06 16:39:41,177 - INFO - Deployment strategy: DeploymentConfig(provider=<CloudProvider.AWS: 'aws'>, deployment_type=<DeploymentType.VM: 'vm'>, instance_type='t3.micro', app_info=AppInfo(app_type='python', dependencies=['flask==2.1.3', 'werkzeug==2.1.2', 'flask-cors==5.0.0'], start_command='cd app && python app.py', port=5000, environment_vars={}, needs_database=False, framework='flask'), region='us-east-1')
+2025-09-06 16:39:41,177 - INFO - Generating Terraform configuration...
+2025-09-06 16:39:41,177 - INFO - Deploying infrastructure with Terraform...
+2025-09-06 16:39:41,177 - INFO - Initializing Terraform...
+2025-09-06 16:39:41,179 - ERROR - Deployment failed: [Errno 2] No such file or directory: 'terraform'
+2025-09-06 16:39:54,764 - INFO - === Starting Auto-Deployment Process ===
+2025-09-06 16:39:54,764 - INFO - Parsing natural language: Deploy this Flask app on AWS
+2025-09-06 16:39:54,764 - INFO - Processing repository/zip: https://github.com/Arvo-AI/hello_world
+2025-09-06 16:39:55,289 - INFO - Repository cloned to: /var/folders/ll/bdsd7zmj3zgg4132tg87rls80000gn/T/tmpeldiebk4
+2025-09-06 16:39:55,289 - INFO - Analyzing repository at: /var/folders/ll/bdsd7zmj3zgg4132tg87rls80000gn/T/tmpeldiebk4
+2025-09-06 16:39:55,290 - INFO - Application analysis complete: AppInfo(app_type='python', dependencies=['flask==2.1.3', 'werkzeug==2.1.2', 'flask-cors==5.0.0'], start_command='cd app && python app.py', port=5000, environment_vars={}, needs_database=False, framework='flask')
+2025-09-06 16:39:55,290 - INFO - Determining deployment strategy...
+2025-09-06 16:39:55,290 - INFO - Deployment strategy: DeploymentConfig(provider=<CloudProvider.AWS: 'aws'>, deployment_type=<DeploymentType.VM: 'vm'>, instance_type='t3.micro', app_info=AppInfo(app_type='python', dependencies=['flask==2.1.3', 'werkzeug==2.1.2', 'flask-cors==5.0.0'], start_command='cd app && python app.py', port=5000, environment_vars={}, needs_database=False, framework='flask'), region='us-east-1')
+2025-09-06 16:39:55,290 - INFO - Generating Terraform configuration...
+2025-09-06 16:39:55,290 - INFO - Deploying infrastructure with Terraform...
+2025-09-06 16:39:55,290 - INFO - Initializing Terraform...
+2025-09-06 16:39:55,293 - ERROR - Deployment failed: [Errno 2] No such file or directory: 'terraform'
+2025-09-06 16:47:09,925 - INFO - === Starting Auto-Deployment Process ===
+2025-09-06 16:47:09,925 - INFO - Parsing natural language: Deploy this Flask app on AWS
+2025-09-06 16:47:09,925 - INFO - Processing repository/zip: https://github.com/Arvo-AI/hello_world
+2025-09-06 16:47:10,512 - INFO - Repository cloned to: /var/folders/ll/bdsd7zmj3zgg4132tg87rls80000gn/T/tmpqgx_b19s
+2025-09-06 16:47:10,512 - INFO - Analyzing repository at: /var/folders/ll/bdsd7zmj3zgg4132tg87rls80000gn/T/tmpqgx_b19s
+2025-09-06 16:47:10,513 - INFO - Application analysis complete: AppInfo(app_type='python', dependencies=['flask==2.1.3', 'werkzeug==2.1.2', 'flask-cors==5.0.0'], start_command='cd app && python app.py', port=5000, environment_vars={}, needs_database=False, framework='flask')
+2025-09-06 16:47:10,513 - INFO - Determining deployment strategy...
+2025-09-06 16:47:10,513 - INFO - Deployment strategy: DeploymentConfig(provider=<CloudProvider.AWS: 'aws'>, deployment_type=<DeploymentType.VM: 'vm'>, instance_type='t3.micro', app_info=AppInfo(app_type='python', dependencies=['flask==2.1.3', 'werkzeug==2.1.2', 'flask-cors==5.0.0'], start_command='cd app && python app.py', port=5000, environment_vars={}, needs_database=False, framework='flask'), region='us-east-1')
+2025-09-06 16:47:10,513 - INFO - Generating Terraform configuration...
+2025-09-06 16:47:10,513 - INFO - Deploying infrastructure with Terraform...
+2025-09-06 16:47:10,514 - INFO - Initializing Terraform...
+2025-09-06 16:47:10,516 - ERROR - Deployment failed: [Errno 2] No such file or directory: 'terraform'
+2025-09-06 16:51:56,010 - INFO - Starting deployment deploy_1757202716
+2025-09-06 16:51:56,010 - INFO - 127.0.0.1 - - [06/Sep/2025 16:51:56] "POST /api/deploy HTTP/1.1" 200 -
+2025-09-06 16:51:56,010 - INFO - === Starting Auto-Deployment Process ===
+2025-09-06 16:51:56,011 - INFO - Parsing natural language: Deploy this flask application on AWS
+2025-09-06 16:51:56,011 - INFO - Processing repository/zip: https://github.com/Arvo-AI/hello_world
+2025-09-06 16:51:56,023 - INFO - 127.0.0.1 - - [06/Sep/2025 16:51:56] "GET /api/status/deploy_1757202716 HTTP/1.1" 200 -
+2025-09-06 16:51:56,639 - INFO - Repository cloned to: /var/folders/ll/bdsd7zmj3zgg4132tg87rls80000gn/T/tmpxlays39q
+2025-09-06 16:51:56,639 - INFO - Analyzing repository at: /var/folders/ll/bdsd7zmj3zgg4132tg87rls80000gn/T/tmpxlays39q
+2025-09-06 16:51:56,640 - INFO - Application analysis complete: AppInfo(app_type='python', dependencies=['flask==2.1.3', 'werkzeug==2.1.2', 'flask-cors==5.0.0'], start_command='cd app && python app.py', port=5000, environment_vars={}, needs_database=False, framework='flask')
+2025-09-06 16:51:56,640 - INFO - Determining deployment strategy...
+2025-09-06 16:51:56,640 - INFO - Deployment strategy: DeploymentConfig(provider=<CloudProvider.AWS: 'aws'>, deployment_type=<DeploymentType.VM: 'vm'>, instance_type='t3.micro', app_info=AppInfo(app_type='python', dependencies=['flask==2.1.3', 'werkzeug==2.1.2', 'flask-cors==5.0.0'], start_command='cd app && python app.py', port=5000, environment_vars={}, needs_database=False, framework='flask'), region='us-east-1')
+2025-09-06 16:51:56,640 - INFO - Generating Terraform configuration...
+2025-09-06 16:51:56,640 - INFO - Deploying infrastructure with Terraform...
+2025-09-06 16:51:56,640 - ERROR - Deployment failed: [Errno 20] Not a directory: 'terraform/main.tf'
+2025-09-06 16:51:56,642 - ERROR - Deployment deploy_1757202716 failed: [Errno 20] Not a directory: 'terraform/main.tf'
+2025-09-06 16:52:01,785 - INFO - 127.0.0.1 - - [06/Sep/2025 16:52:01] "GET /api/status/deploy_1757202716 HTTP/1.1" 200 -
+2025-09-06 16:52:38,629 - INFO - 127.0.0.1 - - [06/Sep/2025 16:52:38] "GET /health HTTP/1.1" 200 -
+2025-09-06 17:01:00,697 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://192.168.4.197:5000
+2025-09-06 17:01:00,697 - INFO - [33mPress CTRL+C to quit[0m
+2025-09-06 17:01:00,698 - INFO -  * Restarting with stat
+2025-09-06 17:01:00,818 - WARNING -  * Debugger is active!
+2025-09-06 17:01:00,822 - INFO -  * Debugger PIN: 131-353-040
+2025-09-06 17:02:27,373 - INFO - === Starting Auto-Deployment Process ===
+2025-09-06 17:02:27,373 - INFO - Parsing natural language: Deploy this Flask app on AWS
+2025-09-06 17:02:27,373 - INFO - Processing repository/zip: https://github.com/Arvo-AI/hello_world
+2025-09-06 17:02:27,967 - INFO - Repository cloned to: /var/folders/ll/bdsd7zmj3zgg4132tg87rls80000gn/T/tmpivqe0p59
+2025-09-06 17:02:27,967 - INFO - Analyzing repository at: /var/folders/ll/bdsd7zmj3zgg4132tg87rls80000gn/T/tmpivqe0p59
+2025-09-06 17:02:27,968 - INFO - Application analysis complete: AppInfo(app_type='python', dependencies=['flask==2.1.3', 'werkzeug==2.1.2', 'flask-cors==5.0.0'], start_command='cd app && python app.py', port=5000, environment_vars={}, needs_database=False, framework='flask')
+2025-09-06 17:02:27,968 - INFO - Determining deployment strategy...
+2025-09-06 17:02:27,968 - INFO - Deployment strategy: DeploymentConfig(provider=<CloudProvider.AWS: 'aws'>, deployment_type=<DeploymentType.VM: 'vm'>, instance_type='t3.micro', app_info=AppInfo(app_type='python', dependencies=['flask==2.1.3', 'werkzeug==2.1.2', 'flask-cors==5.0.0'], start_command='cd app && python app.py', port=5000, environment_vars={}, needs_database=False, framework='flask'), region='us-east-1')
+2025-09-06 17:02:27,968 - INFO - Generating Terraform configuration...
+2025-09-06 17:02:27,968 - INFO - Deploying infrastructure with Terraform...
+2025-09-06 17:02:27,968 - INFO - Initializing Terraform...
+2025-09-06 17:02:27,970 - ERROR - Deployment failed: [Errno 13] Permission denied: 'terraform'
+2025-09-06 17:04:04,922 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://192.168.4.197:5000
+2025-09-06 17:04:04,923 - INFO - [33mPress CTRL+C to quit[0m
+2025-09-06 17:04:04,923 - INFO -  * Restarting with stat
+2025-09-06 17:04:05,056 - WARNING -  * Debugger is active!
+2025-09-06 17:04:05,061 - INFO -  * Debugger PIN: 131-353-040
+2025-09-06 17:11:26,862 - INFO - === Starting Auto-Deployment Process ===
+2025-09-06 17:11:26,862 - INFO - Parsing natural language: Deploy this Flask app on AWS
+2025-09-06 17:11:26,862 - INFO - Processing repository/zip: https://github.com/Arvo-AI/hello_world
+2025-09-06 17:11:27,494 - INFO - Repository cloned to: /var/folders/ll/bdsd7zmj3zgg4132tg87rls80000gn/T/tmptdi37r1v
+2025-09-06 17:11:27,495 - INFO - Analyzing repository at: /var/folders/ll/bdsd7zmj3zgg4132tg87rls80000gn/T/tmptdi37r1v
+2025-09-06 17:11:27,495 - INFO - Application analysis complete: AppInfo(app_type='python', dependencies=['flask==2.1.3', 'werkzeug==2.1.2', 'flask-cors==5.0.0'], start_command='cd app && python app.py', port=5000, environment_vars={}, needs_database=False, framework='flask')
+2025-09-06 17:11:27,495 - INFO - Determining deployment strategy...
+2025-09-06 17:11:27,495 - INFO - Deployment strategy: DeploymentConfig(provider=<CloudProvider.AWS: 'aws'>, deployment_type=<DeploymentType.VM: 'vm'>, instance_type='t3.micro', app_info=AppInfo(app_type='python', dependencies=['flask==2.1.3', 'werkzeug==2.1.2', 'flask-cors==5.0.0'], start_command='cd app && python app.py', port=5000, environment_vars={}, needs_database=False, framework='flask'), region='us-east-1')
+2025-09-06 17:11:27,495 - INFO - Generating Terraform configuration...
+2025-09-06 17:11:27,496 - INFO - Deploying infrastructure with Terraform...
+2025-09-06 17:11:27,496 - INFO - Initializing Terraform...
+2025-09-06 17:11:32,389 - INFO - Planning Terraform deployment...
+2025-09-06 17:12:04,554 - WARNING - AWS credentials not configured. This is a demo mode.
+2025-09-06 17:12:04,555 - INFO - === Auto-Deployment Process Complete ===
+2025-09-06 17:18:41,132 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://192.168.4.197:5000
+2025-09-06 17:18:41,132 - INFO - [33mPress CTRL+C to quit[0m
+2025-09-06 17:18:41,133 - INFO -  * Restarting with stat
+2025-09-06 17:18:41,258 - WARNING -  * Debugger is active!
+2025-09-06 17:18:41,263 - INFO -  * Debugger PIN: 131-353-040
+2025-09-06 17:18:44,910 - INFO - 127.0.0.1 - - [06/Sep/2025 17:18:44] "GET /health HTTP/1.1" 200 -
+2025-09-06 17:20:36,005 - INFO - 127.0.0.1 - - [06/Sep/2025 17:20:36] "GET /health HTTP/1.1" 200 -
+2025-09-06 17:21:07,416 - INFO - 127.0.0.1 - - [06/Sep/2025 17:21:07] "GET / HTTP/1.1" 200 -
+2025-09-06 17:21:29,822 - INFO - Starting deployment deploy_1757204489
+2025-09-06 17:21:29,823 - INFO - 127.0.0.1 - - [06/Sep/2025 17:21:29] "POST /api/deploy HTTP/1.1" 200 -
+2025-09-06 17:21:29,823 - INFO - === Starting Auto-Deployment Process ===
+2025-09-06 17:21:29,823 - INFO - Parsing natural language: Deploy this flask app on AWS
+2025-09-06 17:21:29,823 - INFO - Processing repository/zip: https://github.com/Arvo-AI/hello_world
+2025-09-06 17:21:29,833 - INFO - 127.0.0.1 - - [06/Sep/2025 17:21:29] "GET /api/status/deploy_1757204489 HTTP/1.1" 200 -
+2025-09-06 17:21:30,455 - INFO - Repository cloned to: /var/folders/ll/bdsd7zmj3zgg4132tg87rls80000gn/T/tmpwpfkoo5f
+2025-09-06 17:21:30,455 - INFO - Analyzing repository at: /var/folders/ll/bdsd7zmj3zgg4132tg87rls80000gn/T/tmpwpfkoo5f
+2025-09-06 17:21:30,456 - INFO - Application analysis complete: AppInfo(app_type='python', dependencies=['flask==2.1.3', 'werkzeug==2.1.2', 'flask-cors==5.0.0'], start_command='cd app && python app.py', port=5000, environment_vars={}, needs_database=False, framework='flask')
+2025-09-06 17:21:30,456 - INFO - Determining deployment strategy...
+2025-09-06 17:21:30,456 - INFO - Deployment strategy: DeploymentConfig(provider=<CloudProvider.AWS: 'aws'>, deployment_type=<DeploymentType.VM: 'vm'>, instance_type='t3.micro', app_info=AppInfo(app_type='python', dependencies=['flask==2.1.3', 'werkzeug==2.1.2', 'flask-cors==5.0.0'], start_command='cd app && python app.py', port=5000, environment_vars={}, needs_database=False, framework='flask'), region='us-east-1')
+2025-09-06 17:21:30,456 - INFO - Generating Terraform configuration...
+2025-09-06 17:21:30,456 - INFO - Deploying infrastructure with Terraform...
+2025-09-06 17:21:30,457 - INFO - Initializing Terraform...
+2025-09-06 17:21:33,371 - INFO - Planning Terraform deployment...
+2025-09-06 17:21:34,849 - INFO - 127.0.0.1 - - [06/Sep/2025 17:21:34] "GET /api/status/deploy_1757204489 HTTP/1.1" 200 -
+2025-09-06 17:21:39,864 - INFO - 127.0.0.1 - - [06/Sep/2025 17:21:39] "GET /api/status/deploy_1757204489 HTTP/1.1" 200 -
+2025-09-06 17:21:40,505 - WARNING - AWS credentials not configured. This is a demo mode.
+2025-09-06 17:21:40,506 - INFO - === Auto-Deployment Process Complete ===
+2025-09-06 17:21:40,513 - INFO - Deployment deploy_1757204489 completed successfully
+2025-09-06 17:21:45,712 - INFO - 127.0.0.1 - - [06/Sep/2025 17:21:45] "GET /api/status/deploy_1757204489 HTTP/1.1" 200 -
+2025-09-06 17:22:07,655 - INFO - === Starting Auto-Deployment Process ===
+2025-09-06 17:22:07,655 - INFO - Parsing natural language: Deploy this Flask app on AWS
+2025-09-06 17:22:07,655 - INFO - Processing repository/zip: https://github.com/Arvo-AI/hello_world
+2025-09-06 17:22:08,204 - INFO - Repository cloned to: /var/folders/ll/bdsd7zmj3zgg4132tg87rls80000gn/T/tmppqtjpnp_
+2025-09-06 17:22:08,204 - INFO - Analyzing repository at: /var/folders/ll/bdsd7zmj3zgg4132tg87rls80000gn/T/tmppqtjpnp_
+2025-09-06 17:22:08,205 - INFO - Application analysis complete: AppInfo(app_type='python', dependencies=['flask==2.1.3', 'werkzeug==2.1.2', 'flask-cors==5.0.0'], start_command='cd app && python app.py', port=5000, environment_vars={}, needs_database=False, framework='flask')
+2025-09-06 17:22:08,205 - INFO - Determining deployment strategy...
+2025-09-06 17:22:08,205 - INFO - Deployment strategy: DeploymentConfig(provider=<CloudProvider.AWS: 'aws'>, deployment_type=<DeploymentType.VM: 'vm'>, instance_type='t3.micro', app_info=AppInfo(app_type='python', dependencies=['flask==2.1.3', 'werkzeug==2.1.2', 'flask-cors==5.0.0'], start_command='cd app && python app.py', port=5000, environment_vars={}, needs_database=False, framework='flask'), region='us-east-1')
+2025-09-06 17:22:08,205 - INFO - Generating Terraform configuration...
+2025-09-06 17:22:08,205 - INFO - Deploying infrastructure with Terraform...
+2025-09-06 17:22:08,205 - INFO - Initializing Terraform...
+2025-09-06 17:22:14,036 - INFO - Planning Terraform deployment...
+2025-09-06 17:22:21,825 - WARNING - AWS credentials not configured. This is a demo mode.
+2025-09-06 17:22:21,826 - INFO - === Auto-Deployment Process Complete ===
+2025-09-06 17:24:06,082 - INFO - Starting deployment deploy_1757204646
+2025-09-06 17:24:06,082 - INFO - 127.0.0.1 - - [06/Sep/2025 17:24:06] "POST /api/deploy HTTP/1.1" 200 -
+2025-09-06 17:24:06,082 - INFO - === Starting Auto-Deployment Process ===
+2025-09-06 17:24:06,082 - INFO - Parsing natural language: Deploy this flask app on AWS
+2025-09-06 17:24:06,082 - INFO - Processing repository/zip: https://github.com/Arvo-AI/hello_world
+2025-09-06 17:24:06,093 - INFO - 127.0.0.1 - - [06/Sep/2025 17:24:06] "GET /api/status/deploy_1757204646 HTTP/1.1" 200 -
+2025-09-06 17:24:06,691 - INFO - Repository cloned to: /var/folders/ll/bdsd7zmj3zgg4132tg87rls80000gn/T/tmpc2bqeicw
+2025-09-06 17:24:06,692 - INFO - Analyzing repository at: /var/folders/ll/bdsd7zmj3zgg4132tg87rls80000gn/T/tmpc2bqeicw
+2025-09-06 17:24:06,692 - INFO - Application analysis complete: AppInfo(app_type='python', dependencies=['flask==2.1.3', 'werkzeug==2.1.2', 'flask-cors==5.0.0'], start_command='cd app && python app.py', port=5000, environment_vars={}, needs_database=False, framework='flask')
+2025-09-06 17:24:06,692 - INFO - Determining deployment strategy...
+2025-09-06 17:24:06,692 - INFO - Deployment strategy: DeploymentConfig(provider=<CloudProvider.AWS: 'aws'>, deployment_type=<DeploymentType.VM: 'vm'>, instance_type='t3.micro', app_info=AppInfo(app_type='python', dependencies=['flask==2.1.3', 'werkzeug==2.1.2', 'flask-cors==5.0.0'], start_command='cd app && python app.py', port=5000, environment_vars={}, needs_database=False, framework='flask'), region='us-east-1')
+2025-09-06 17:24:06,692 - INFO - Generating Terraform configuration...
+2025-09-06 17:24:06,692 - INFO - Deploying infrastructure with Terraform...
+2025-09-06 17:24:06,693 - INFO - Initializing Terraform...
+2025-09-06 17:24:09,410 - INFO - Planning Terraform deployment...
+2025-09-06 17:24:11,099 - INFO - 127.0.0.1 - - [06/Sep/2025 17:24:11] "GET /api/status/deploy_1757204646 HTTP/1.1" 200 -
+2025-09-06 17:24:16,236 - WARNING - AWS credentials not configured. This is a demo mode.
+2025-09-06 17:24:16,236 - INFO - === Auto-Deployment Process Complete ===
+2025-09-06 17:24:16,239 - INFO - Deployment deploy_1757204646 completed successfully
+2025-09-06 17:24:16,803 - INFO - 127.0.0.1 - - [06/Sep/2025 17:24:16] "GET /api/status/deploy_1757204646 HTTP/1.1" 200 -
+2025-09-06 17:25:22,990 - INFO - 127.0.0.1 - - [06/Sep/2025 17:25:22] "GET / HTTP/1.1" 200 -
+2025-09-06 17:25:44,469 - INFO - Starting deployment deploy_1757204744
+2025-09-06 17:25:44,470 - INFO - 127.0.0.1 - - [06/Sep/2025 17:25:44] "POST /api/deploy HTTP/1.1" 200 -
+2025-09-06 17:25:44,470 - INFO - === Starting Auto-Deployment Process ===
+2025-09-06 17:25:44,470 - INFO - Parsing natural language: Deploy this flask app on AWS
+2025-09-06 17:25:44,470 - INFO - Processing repository/zip: https://github.com/Arvo-AI/hello_world
+2025-09-06 17:25:44,476 - INFO - 127.0.0.1 - - [06/Sep/2025 17:25:44] "GET /api/status/deploy_1757204744 HTTP/1.1" 200 -
+2025-09-06 17:25:45,126 - INFO - Repository cloned to: /var/folders/ll/bdsd7zmj3zgg4132tg87rls80000gn/T/tmplkp6z958
+2025-09-06 17:25:45,126 - INFO - Analyzing repository at: /var/folders/ll/bdsd7zmj3zgg4132tg87rls80000gn/T/tmplkp6z958
+2025-09-06 17:25:45,126 - INFO - Application analysis complete: AppInfo(app_type='python', dependencies=['flask==2.1.3', 'werkzeug==2.1.2', 'flask-cors==5.0.0'], start_command='cd app && python app.py', port=5000, environment_vars={}, needs_database=False, framework='flask')
+2025-09-06 17:25:45,126 - INFO - Determining deployment strategy...
+2025-09-06 17:25:45,126 - INFO - Deployment strategy: DeploymentConfig(provider=<CloudProvider.AWS: 'aws'>, deployment_type=<DeploymentType.VM: 'vm'>, instance_type='t3.micro', app_info=AppInfo(app_type='python', dependencies=['flask==2.1.3', 'werkzeug==2.1.2', 'flask-cors==5.0.0'], start_command='cd app && python app.py', port=5000, environment_vars={}, needs_database=False, framework='flask'), region='us-east-1')
+2025-09-06 17:25:45,126 - INFO - Generating Terraform configuration...
+2025-09-06 17:25:45,126 - INFO - Deploying infrastructure with Terraform...
+2025-09-06 17:25:45,127 - INFO - Initializing Terraform...
+2025-09-06 17:25:47,844 - INFO - Planning Terraform deployment...
+2025-09-06 17:25:49,484 - INFO - 127.0.0.1 - - [06/Sep/2025 17:25:49] "GET /api/status/deploy_1757204744 HTTP/1.1" 200 -
+2025-09-06 17:25:54,840 - INFO - 127.0.0.1 - - [06/Sep/2025 17:25:54] "GET /api/status/deploy_1757204744 HTTP/1.1" 200 -
+2025-09-06 17:25:55,560 - WARNING - AWS credentials not configured. This is a demo mode.
+2025-09-06 17:25:55,560 - INFO - === Auto-Deployment Process Complete ===
+2025-09-06 17:25:55,562 - INFO - Deployment deploy_1757204744 completed successfully
+2025-09-06 17:26:00,814 - INFO - 127.0.0.1 - - [06/Sep/2025 17:26:00] "GET /api/status/deploy_1757204744 HTTP/1.1" 200 -
+2025-09-06 17:26:25,814 - INFO - === Starting Auto-Deployment Process ===
+2025-09-06 17:26:25,815 - INFO - Parsing natural language: Deploy this Flask app on AWS
+2025-09-06 17:26:25,815 - INFO - Processing repository/zip: https://github.com/Arvo-AI/hello_world
+2025-09-06 17:26:26,369 - INFO - Repository cloned to: /var/folders/ll/bdsd7zmj3zgg4132tg87rls80000gn/T/tmpdws6hdbi
+2025-09-06 17:26:26,369 - INFO - Analyzing repository at: /var/folders/ll/bdsd7zmj3zgg4132tg87rls80000gn/T/tmpdws6hdbi
+2025-09-06 17:26:26,370 - INFO - Application analysis complete: AppInfo(app_type='python', dependencies=['flask==2.1.3', 'werkzeug==2.1.2', 'flask-cors==5.0.0'], start_command='cd app && python app.py', port=5000, environment_vars={}, needs_database=False, framework='flask')
+2025-09-06 17:26:26,370 - INFO - Determining deployment strategy...
+2025-09-06 17:26:26,370 - INFO - Deployment strategy: DeploymentConfig(provider=<CloudProvider.AWS: 'aws'>, deployment_type=<DeploymentType.VM: 'vm'>, instance_type='t3.micro', app_info=AppInfo(app_type='python', dependencies=['flask==2.1.3', 'werkzeug==2.1.2', 'flask-cors==5.0.0'], start_command='cd app && python app.py', port=5000, environment_vars={}, needs_database=False, framework='flask'), region='us-east-1')
+2025-09-06 17:26:26,370 - INFO - Generating Terraform configuration...
+2025-09-06 17:26:26,370 - INFO - Deploying infrastructure with Terraform...
+2025-09-06 17:26:26,371 - INFO - Initializing Terraform...
+2025-09-06 17:26:28,962 - INFO - Planning Terraform deployment...
+2025-09-06 17:26:35,777 - WARNING - AWS credentials not configured. This is a demo mode.
+2025-09-06 17:26:35,777 - INFO - === Auto-Deployment Process Complete ===
+2025-09-06 17:29:35,430 - INFO - 127.0.0.1 - - [06/Sep/2025 17:29:35] "GET / HTTP/1.1" 200 -
+2025-09-06 17:29:47,173 - INFO - Starting deployment deploy_1757204987
+2025-09-06 17:29:47,173 - INFO - 127.0.0.1 - - [06/Sep/2025 17:29:47] "POST /api/deploy HTTP/1.1" 200 -
+2025-09-06 17:29:47,173 - INFO - === Starting Auto-Deployment Process ===
+2025-09-06 17:29:47,174 - INFO - Parsing natural language: Deploy this flask app on AWS
+2025-09-06 17:29:47,174 - INFO - Processing repository/zip: https://github.com/Arvo-AI/hello_world
+2025-09-06 17:29:47,201 - INFO - 127.0.0.1 - - [06/Sep/2025 17:29:47] "GET /api/status/deploy_1757204987 HTTP/1.1" 200 -
+2025-09-06 17:29:47,903 - INFO - Repository cloned to: /var/folders/ll/bdsd7zmj3zgg4132tg87rls80000gn/T/tmpoo6aym_a
+2025-09-06 17:29:47,904 - INFO - Analyzing repository at: /var/folders/ll/bdsd7zmj3zgg4132tg87rls80000gn/T/tmpoo6aym_a
+2025-09-06 17:29:47,904 - INFO - Application analysis complete: AppInfo(app_type='python', dependencies=['flask==2.1.3', 'werkzeug==2.1.2', 'flask-cors==5.0.0'], start_command='cd app && python app.py', port=5000, environment_vars={}, needs_database=False, framework='flask')
+2025-09-06 17:29:47,904 - INFO - Determining deployment strategy...
+2025-09-06 17:29:47,904 - INFO - Deployment strategy: DeploymentConfig(provider=<CloudProvider.AWS: 'aws'>, deployment_type=<DeploymentType.VM: 'vm'>, instance_type='t3.micro', app_info=AppInfo(app_type='python', dependencies=['flask==2.1.3', 'werkzeug==2.1.2', 'flask-cors==5.0.0'], start_command='cd app && python app.py', port=5000, environment_vars={}, needs_database=False, framework='flask'), region='us-east-1')
+2025-09-06 17:29:47,904 - INFO - Generating Terraform configuration...
+2025-09-06 17:29:47,904 - INFO - Deploying infrastructure with Terraform...
+2025-09-06 17:29:47,905 - INFO - Initializing Terraform...
+2025-09-06 17:29:50,821 - INFO - Planning Terraform deployment...
+2025-09-06 17:29:52,207 - INFO - 127.0.0.1 - - [06/Sep/2025 17:29:52] "GET /api/status/deploy_1757204987 HTTP/1.1" 200 -
+2025-09-06 17:29:57,216 - INFO - 127.0.0.1 - - [06/Sep/2025 17:29:57] "GET /api/status/deploy_1757204987 HTTP/1.1" 200 -
+2025-09-06 17:29:58,871 - WARNING - AWS credentials not configured. This is a demo mode.
+2025-09-06 17:29:58,871 - INFO - === Auto-Deployment Process Complete ===
+2025-09-06 17:29:58,874 - INFO - Deployment deploy_1757204987 completed successfully
+2025-09-06 17:30:02,223 - INFO - 127.0.0.1 - - [06/Sep/2025 17:30:02] "GET /api/status/deploy_1757204987 HTTP/1.1" 200 -
+2025-09-06 17:30:22,069 - INFO - === Starting Auto-Deployment Process ===
+2025-09-06 17:30:22,069 - INFO - Parsing natural language: Deploy this Flask app on AWS
+2025-09-06 17:30:22,069 - INFO - Processing repository/zip: https://github.com/Arvo-AI/hello_world
+2025-09-06 17:30:22,685 - INFO - Repository cloned to: /var/folders/ll/bdsd7zmj3zgg4132tg87rls80000gn/T/tmpnjb0jfwn
+2025-09-06 17:30:22,685 - INFO - Analyzing repository at: /var/folders/ll/bdsd7zmj3zgg4132tg87rls80000gn/T/tmpnjb0jfwn
+2025-09-06 17:30:22,686 - INFO - Application analysis complete: AppInfo(app_type='python', dependencies=['flask==2.1.3', 'werkzeug==2.1.2', 'flask-cors==5.0.0'], start_command='cd app && python app.py', port=5000, environment_vars={}, needs_database=False, framework='flask')
+2025-09-06 17:30:22,686 - INFO - Determining deployment strategy...
+2025-09-06 17:30:22,686 - INFO - Deployment strategy: DeploymentConfig(provider=<CloudProvider.AWS: 'aws'>, deployment_type=<DeploymentType.VM: 'vm'>, instance_type='t3.micro', app_info=AppInfo(app_type='python', dependencies=['flask==2.1.3', 'werkzeug==2.1.2', 'flask-cors==5.0.0'], start_command='cd app && python app.py', port=5000, environment_vars={}, needs_database=False, framework='flask'), region='us-east-1')
+2025-09-06 17:30:22,686 - INFO - Generating Terraform configuration...
+2025-09-06 17:30:22,686 - INFO - Deploying infrastructure with Terraform...
+2025-09-06 17:30:22,687 - INFO - Initializing Terraform...
+2025-09-06 17:30:25,423 - INFO - Planning Terraform deployment...
+2025-09-06 17:30:32,681 - WARNING - AWS credentials not configured. This is a demo mode.
+2025-09-06 17:30:32,681 - INFO - === Auto-Deployment Process Complete ===
