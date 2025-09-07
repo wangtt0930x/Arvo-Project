@@ -155,7 +155,7 @@ The system automatically generates Terraform configurations with:
 - Error tracking
 - Cost monitoring
 
-## 🔒 Security Features
+## Security Features
 
 - **VPC Isolation**: Applications deployed in private networks
 - **Security Groups**: Restrictive firewall rules
